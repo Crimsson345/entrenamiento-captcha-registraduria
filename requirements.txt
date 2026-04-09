@@ -1,0 +1,44 @@
+# ============================================================
+# REGISTRADURÍA CNN+CTC — requirements.txt
+# Instalar con:  pip install -r requirements.txt
+# Python recomendado: 3.10 o 3.11
+# ============================================================
+
+# ── Selenium / Web ───────────────────────────────────────────
+selenium==4.20.0
+chromedriver-autoinstaller==0.6.4
+urllib3==1.26.18
+requests==2.31.0
+
+# ── Procesamiento de imagen ──────────────────────────────────
+Pillow>=11.0.0
+opencv-python==4.9.0.80
+numpy==1.26.4
+albumentations==1.4.4
+imgaug==0.4.0
+
+# ── OCR fallback (EasyOCR) ───────────────────────────────────
+easyocr==1.7.1
+
+# ── Deep Learning (CNN+CTC) ──────────────────────────────────
+torch==2.2.2
+torchvision==0.17.2
+
+# ── Excel / datos ────────────────────────────────────────────
+pandas==2.2.2
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# ── Métricas / visualización ─────────────────────────────────
+scikit-learn==1.5.0
+matplotlib==3.9.0
+seaborn==0.13.2
+tqdm==4.66.2
+
+# ── Exportación ONNX ─────────────────────────────────────────
+onnx==1.16.0
+onnxruntime==1.17.1
+
+# ── Utilidades ───────────────────────────────────────────────
+pyyaml==6.0.1
+loguru==0.7.2

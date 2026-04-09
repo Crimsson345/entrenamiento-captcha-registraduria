@@ -1,0 +1,6 @@
+IMG_WIDTH = 200
+IMG_HEIGHT = 50
+BATCH_SIZE = 16
+EPOCHS = 30
+
+CHARACTERS = "abcdefghijklmnopqrstuvwxyz0123456789"

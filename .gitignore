@@ -1,0 +1,27 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Datos y datasets
+dataset/
+dataset.zip
+captcha_dataset/
+captcha_fails/
+captcha_ok/
+training_data.csv
+
+# Modelos y checkpoints
+checkpoints/
+*.pt
+*.onnx
+modelos/
+
+# Archivos grandes de Excel
+*.xlsx
+
+# Archivos de configuración locales
+*.json
